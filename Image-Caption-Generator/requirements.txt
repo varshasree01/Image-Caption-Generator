@@ -1,0 +1,7 @@
+flask
+torch
+transformers
+gensim==4.3.3
+numpy
+scipy>=1.7.0,<1.14.0
+scikit-learn

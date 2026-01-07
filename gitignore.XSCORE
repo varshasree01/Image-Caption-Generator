@@ -1,0 +1,48 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Flask uploads folder
+static/uploads/*
+
+# Model files 
+*.h5
+*.pkl
+*.pt
+*.ckpt
+
+# Logs
+*.log
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Build artifacts
+build/
+dist/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Python egg metadata
+*.egg-info/
+.eggs/
+
+# Environment variables
+.env
+.env.*
